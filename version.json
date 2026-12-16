@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.6.0/Dex-Setup.exe",
-  "sha256": "1b3c3fabbeda478e36c4312d3bfffcab5d662c9a1994cbd3722f4f1e0dfe67e7",
-  "notes": "Новогоднее оформление, новая главная и кастомизация, скриншот с рисованием и переводом, субтитры с переводом, исправление раскладки двойным Ctrl, файлы с полки на телефон. Dex стал легче (~80 МБ меньше) и меньше нагружает компьютер."
+  "version": "1.6.1",
+  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.6.1/Dex-Setup.exe",
+  "sha256": "bc7680d578e06bf3b8a5fdfc2833089df3f3eda7edb1ff41788eed40ea76091d",
+  "notes": "Исправления: связь с телефоном и Discord снова работают, скриншот закрывается клавишей Esc. Инструкция BIOS для включения ПК с телефона перенесена в раздел «Телефон»."
 }
