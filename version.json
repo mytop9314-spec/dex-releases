@@ -1,6 +1,6 @@
 {
-  "version": "1.6.2",
-  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.6.2/Dex-Setup.exe",
-  "sha256": "6fde5dd0b2d7ddbe0c77e8b76a179de22f1009afbb3f5113ab3acd14e8bcd49d",
-  "notes": "Заряд устройств, тревога и свет теперь можно показывать прямо на панели задач рядом с часами — включается в настройках этих разделов."
+  "version": "1.6.3",
+  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.6.3/Dex-Setup.exe",
+  "sha256": "a1a5b6306a240948357e78fb6495f9353d8a57171f5cbb4fdfbd2db0fb6bbb37",
+  "notes": "Обновление в один шаг: установщик сам знает, где стоит Dex. Заряд, тревога и свет — прямо на панели задач. Окно «Что нового» после каждого обновления."
 }
