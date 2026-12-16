@@ -1,6 +1,6 @@
 {
-  "version": "1.6.1",
-  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.6.1/Dex-Setup.exe",
-  "sha256": "bc7680d578e06bf3b8a5fdfc2833089df3f3eda7edb1ff41788eed40ea76091d",
-  "notes": "Исправления: связь с телефоном и Discord снова работают, скриншот закрывается клавишей Esc. Инструкция BIOS для включения ПК с телефона перенесена в раздел «Телефон»."
+  "version": "1.6.2",
+  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.6.2/Dex-Setup.exe",
+  "sha256": "6fde5dd0b2d7ddbe0c77e8b76a179de22f1009afbb3f5113ab3acd14e8bcd49d",
+  "notes": "Заряд устройств, тревога и свет теперь можно показывать прямо на панели задач рядом с часами — включается в настройках этих разделов."
 }
