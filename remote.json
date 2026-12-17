@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "1.6",
-  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/remote-1.6/Dex-Remote.apk",
-  "sha256": "f367106efbcc72e02ea891119652ac07be80befc24dc3dee23027b1f9546bfe8",
-  "size": 728805,
-  "notes": "QR-код больше не пишет «код неверный», компьютер по 4 цифрам находится сразу, файлы с полки Dex, обновление прямо из приложения."
+  "versionCode": 27,
+  "versionName": "1.7",
+  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/remote-1.7/Dex-Remote.apk",
+  "sha256": "0b9012dee079924b9262f31f423f7cb7cb81757fdfce0c735e2ae3764f72f312",
+  "size": 744649,
+  "notes": "Новый вид: вкладки «Команды · ПК · Файлы · Настройки». Буфер обмена с компьютером, громкость ползунком, уведомления и звонки — на острове Dex, недавние файлы."
 }
