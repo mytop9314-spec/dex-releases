@@ -1,6 +1,6 @@
 {
-  "version": "1.6.3",
-  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.6.3/Dex-Setup.exe",
-  "sha256": "a1a5b6306a240948357e78fb6495f9353d8a57171f5cbb4fdfbd2db0fb6bbb37",
-  "notes": "Обновление в один шаг: установщик сам знает, где стоит Dex. Заряд, тревога и свет — прямо на панели задач. Окно «Что нового» после каждого обновления."
+  "version": "1.7.0",
+  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.7.0/Dex-Setup.exe",
+  "sha256": "84d6eb7287e694da749ac3ffc52e07beae2043648601709444fc5ebd0c740dc8",
+  "notes": "Телефон по-новому, перевод без интернета, сценарии и фокус, созвоны в календаре, подсказки в разделах и обновления сами."
 }
