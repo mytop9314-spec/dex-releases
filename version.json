@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.7.0/Dex-Setup.exe",
-  "sha256": "84d6eb7287e694da749ac3ffc52e07beae2043648601709444fc5ebd0c740dc8",
-  "notes": "Телефон по-новому, перевод без интернета, сценарии и фокус, созвоны в календаре, подсказки в разделах и обновления сами."
+  "version": "1.7.1",
+  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.7.1/Dex-Setup.exe",
+  "sha256": "0e488fca555cf2a18d5ae9a486b4c7cac91badd25ca5f48e7c04626151928e87",
+  "notes": "Файлы с телефона на компьютер и музыка с компьютера в Пульте: назад, пауза, вперёд и громкость."
 }
