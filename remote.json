@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "1.7",
-  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/remote-1.7/Dex-Remote.apk",
-  "sha256": "0b9012dee079924b9262f31f423f7cb7cb81757fdfce0c735e2ae3764f72f312",
-  "size": 744649,
-  "notes": "Новый вид: вкладки «Команды · ПК · Файлы · Настройки». Буфер обмена с компьютером, громкость ползунком, уведомления и звонки — на острове Dex, недавние файлы."
+  "versionCode": 29,
+  "versionName": "1.8",
+  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/remote-1.8/Dex-Remote.apk",
+  "sha256": "6ba32c43b3ff68d776880226cafd6083e2f0e591748d4917cdc2806f6a0725a8",
+  "size": 790817,
+  "notes": "Новый светлячок Dex, компьютер горит зелёным или красным, команды голосом, свои быстрые кнопки, музыка с компьютера на главной, буфер обмена полем, отправка фото и файлов на компьютер кнопкой «+»."
 }
