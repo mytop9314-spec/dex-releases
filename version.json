@@ -1,6 +1,6 @@
 {
-  "version": "1.7.1",
-  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.7.1/Dex-Setup.exe",
-  "sha256": "0e488fca555cf2a18d5ae9a486b4c7cac91badd25ca5f48e7c04626151928e87",
-  "notes": "Файлы с телефона на компьютер и музыка с компьютера в Пульте: назад, пауза, вперёд и громкость."
+  "version": "1.7.2",
+  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.7.2/Dex-Setup.exe",
+  "sha256": "a8161eced3e3468e297ff91a0e5ff9a4738dd5577d7a2c7419955e839ba9eb1f",
+  "notes": "Быстрый запуск Dex сразу после входа в Windows и вход без пароля при включении компьютера с телефона."
 }
