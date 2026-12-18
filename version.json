@@ -1,6 +1,6 @@
 {
-  "version": "1.7.2",
-  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.7.2/Dex-Setup.exe",
-  "sha256": "a8161eced3e3468e297ff91a0e5ff9a4738dd5577d7a2c7419955e839ba9eb1f",
-  "notes": "Быстрый запуск Dex сразу после входа в Windows и вход без пароля при включении компьютера с телефона."
+  "version": "1.7.3",
+  "url": "https://github.com/mytop9314-spec/dex-releases/releases/download/v1.7.3/Dex-Setup.exe",
+  "sha256": "951c0e409985eb88d3d8236a5c417fbeae9b6b986e7822fb1a6ef6e86347162c",
+  "notes": "Подсказка про пароль для входа без пароля: нужен пароль учётной записи, а не ПИН-код, и ссылки Microsoft, чтобы сбросить или сменить его."
 }
